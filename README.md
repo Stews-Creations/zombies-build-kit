@@ -2,7 +2,7 @@
 
 Zombies Build Kit is a Minecraft Java gameplay and map-authoring project. This repository coordinates the shared components through Git submodules pinned to compatible commits.
 
-In development for Minecraft Java 26.2. Shared base datapack and resource packs, structure templates, and the VR companion mod are available for integration testing. The server app hosts a prepared world for multiplayer. The maps component contains editable Nacht and template worlds; playable releases still require testing.
+In development for Minecraft Java 26.3. Shared base datapack and resource packs, structure templates, and the VR companion mod are available for integration testing. The server app hosts a prepared world for multiplayer. The maps component contains editable Nacht and template worlds; playable releases still require testing.
 
 ## Components
 
